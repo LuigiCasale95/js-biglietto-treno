@@ -12,3 +12,17 @@ per controllare che la vostra logica sui prezzi funzioni correttamente, provate 
 100km, 70 anni => prezzo corretto: €12.60,********/
 
 
+//inserimento dati utente
+const kmUtente= parseInt (prompt("inserisci numero dei km da percorrere"))
+console.log(kmUtente)
+const etaUtente= parseInt (prompt("Inserisci la tua età"))
+console.log(etaUtente)
+
+//definire prezzo a km (0.21)
+let prezzoAlKm = 0.21
+console.log(prezzoAlKm)
+
+//scontistiche per età
+
+
+//calcolo prezzo biglietto
